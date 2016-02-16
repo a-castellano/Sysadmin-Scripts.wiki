@@ -1,3 +1,8 @@
+I use [Vagrant](https://www.vagrantup.com/) for deploying clean VM quickly and use them to make tests.
+
+This vagrant script creates two virtual machines (Debian 8 and Ubuntu 14.04) with access to my local network. After the deploying each vm executes bootstrap-ansible.sh.
+
+VagrantFile
 ```python
 Vagrant.configure("2") do |config|
     config.vm.network "public_network"
@@ -20,4 +25,14 @@ Vagrant.configure("2") do |config|
         testDebian_config.vm.provision :shell, path: "bootstrap-ansible.sh"
     end
 end
+```
+
+bootstrap-ansible.sh
+```bash
+#!/usr/bin/env bash
+#Set your ssh key, it would be your master_key.pub 
+touch /root/.ssh
+echo "YOUR KEY" >> /root/.ssh/authorized_keys
+apt-get update -y
+apt-get upgrade -y
 ```
