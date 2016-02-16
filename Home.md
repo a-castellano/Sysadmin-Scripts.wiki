@@ -5,6 +5,5 @@ I hope you find this repo interesting and useful.
 ***
 
 ## Content
-* [Vagrant Machine Test](https://github.com/a-castellano/Sysadmin-Scripts/wiki/Vagrant-Machine-Test)
-My vagrant development environment for making tests with ansible.
+* [Vagrant Machine Test](https://github.com/a-castellano/Sysadmin-Scripts/wiki/Vagrant-Machine-Test) - My vagrant development environment for making tests with ansible.
 * Ansible Scripts
