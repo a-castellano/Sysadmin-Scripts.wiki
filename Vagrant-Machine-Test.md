@@ -38,3 +38,5 @@ echo "YOUR KEY" >> /root/.ssh/authorized_keys
 apt-get update -y
 apt-get upgrade -y
 ```
+
+After deploy ends you can access to the VM's using you own key or using vagrant. 
