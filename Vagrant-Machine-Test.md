@@ -30,8 +30,10 @@ end
 bootstrap-ansible.sh
 ```bash
 #!/usr/bin/env bash
+
+#Make a copy of this file called bootstrap-ansible.sh 
 #Set your ssh key, it would be your master_key.pub 
-touch /root/.ssh
+mkdir -p /root/.ssh
 echo "YOUR KEY" >> /root/.ssh/authorized_keys
 apt-get update -y
 apt-get upgrade -y
