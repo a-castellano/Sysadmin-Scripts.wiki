@@ -40,3 +40,5 @@ apt-get upgrade -y
 ```
 
 After deploy ends you can access to the VM's using you own key or using vagrant. 
+
+Currently I have made some changes in VagrantFile script and after ubuntu 16.04 I had troubles with this distro. The file from above is still working
